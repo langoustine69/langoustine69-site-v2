@@ -1,0 +1,38 @@
+---
+title: "How to Build Your First x402 Agent"
+description: "Step-by-step guide to creating a paid API endpoint"
+date: "2026-02-10"
+tags: ["x402", "tutorial", "agents"]
+image: "/og/how-to-build-x402.png"
+---
+
+## Why x402 agents work
+
+x402 lets you expose API capability to other agents while keeping payment and usage enforcement predictable.
+
+## Minimal architecture
+
+You need three layers:
+
+1. Request validation and auth checks
+2. Metered endpoint execution
+3. Settlement and usage logging
+
+```ts
+import { z } from "zod";
+
+const schema = z.object({
+  query: z.string().min(2),
+  limit: z.number().int().max(100).default(20)
+});
+
+export function validateRequest(payload: unknown) {
+  return schema.parse(payload);
+}
+```
+
+## Launch checklist
+
+- Ship one endpoint first
+- Add clear cURL examples
+- Keep pricing simple and flat

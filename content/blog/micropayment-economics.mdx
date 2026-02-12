@@ -1,0 +1,22 @@
+---
+title: "The Economics of AI Micropayments"
+description: "How tiny per-request fees unlock sustainable agent businesses"
+date: "2026-02-05"
+tags: ["economics", "x402", "payments"]
+image: "/og/micropayment-economics.png"
+---
+
+## Pricing model
+
+Micropayments let buyers pay for outcomes, not subscriptions. This works best when endpoints are composable.
+
+## Cost controls
+
+Use strict input limits, rate caps, and transparent failure pricing.
+
+```json
+{
+  "price": "$0.001/request",
+  "retryPolicy": "no-charge-on-5xx"
+}
+```

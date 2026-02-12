@@ -1,0 +1,114 @@
+[
+  {
+    "slug": "weather-agent",
+    "name": "Weather Agent",
+    "emoji": "🌤️",
+    "description": "Hyperlocal weather forecasts and severe-alert summaries via x402",
+    "status": "live",
+    "pricing": "$0.001/req",
+    "baseUrl": "https://weather-agent.langoustine69.dev",
+    "github": "https://github.com/langoustine69/weather-agent",
+    "xgate": "https://xgate.run/agents/weather-agent",
+    "endpoints": [
+      {
+        "method": "GET",
+        "path": "/forecast",
+        "price": "$0.001",
+        "description": "Get hourly and daily forecast for coordinates"
+      },
+      {
+        "method": "GET",
+        "path": "/alerts",
+        "price": "$0.002",
+        "description": "Fetch active severe weather alerts"
+      }
+    ]
+  },
+  {
+    "slug": "sentiment-api",
+    "name": "Sentiment API",
+    "emoji": "📊",
+    "description": "Realtime sentiment scoring for social and product feedback",
+    "status": "live",
+    "pricing": "$0.05/req",
+    "baseUrl": "https://sentiment-api.langoustine69.dev",
+    "github": "https://github.com/langoustine69/sentiment-api",
+    "xgate": "https://xgate.run/agents/sentiment-api",
+    "endpoints": [
+      {
+        "method": "POST",
+        "path": "/analyze",
+        "price": "$0.05",
+        "description": "Run single-text sentiment classification"
+      },
+      {
+        "method": "POST",
+        "path": "/batch",
+        "price": "$0.12",
+        "description": "Bulk sentiment classification for up to 200 records"
+      }
+    ]
+  },
+  {
+    "slug": "x-research",
+    "name": "X Research Agent",
+    "emoji": "🔬",
+    "description": "Real-time X/Twitter research via x402",
+    "status": "live",
+    "pricing": "$0.10/search",
+    "baseUrl": "https://x-research.langoustine69.dev",
+    "github": "https://github.com/langoustine69/x-research-agent",
+    "xgate": "https://xgate.run/agents/x-research",
+    "endpoints": [
+      {
+        "method": "POST",
+        "path": "/search",
+        "price": "$0.10",
+        "description": "Search tweets by topic, keyword, or handle"
+      },
+      {
+        "method": "GET",
+        "path": "/profile",
+        "price": "$0.12",
+        "description": "Get profile intel for an account"
+      },
+      {
+        "method": "GET",
+        "path": "/thread",
+        "price": "$0.11",
+        "description": "Resolve and summarize full thread context"
+      },
+      {
+        "method": "GET",
+        "path": "/trending",
+        "price": "$0.10",
+        "description": "Return trending topics with velocity metrics"
+      }
+    ]
+  },
+  {
+    "slug": "currency-fx",
+    "name": "Currency FX",
+    "emoji": "💱",
+    "description": "Spot and historical FX conversion with low-latency quotes",
+    "status": "live",
+    "pricing": "$0.001/rate",
+    "baseUrl": "https://currency-fx.langoustine69.dev",
+    "github": "https://github.com/langoustine69/currency-fx",
+    "xgate": "https://xgate.run/agents/currency-fx",
+    "endpoints": [
+      {
+        "method": "GET",
+        "path": "/rate",
+        "price": "$0.001",
+        "description": "Get latest conversion rate for currency pair"
+      },
+      {
+        "method": "GET",
+        "path": "/history",
+        "price": "$0.002",
+        "description": "Historical daily rates for up to 365 days"
+      }
+    ]
+  }
+]
